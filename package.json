@@ -41,7 +41,7 @@
     "@tanstack/devtools-vite": "0.8.8",
     "@tanstack/eslint-plugin-router": "1.163.1",
     "@tanstack/react-devtools": "0.10.17",
-    "@tanstack/react-query-devtools": "5.108.9",
+    "@tanstack/react-query-devtools": "5.108.10",
     "@tanstack/react-router-devtools": "1.167.7",
     "@tanstack/router-vite-plugin": "1.167.53",
     "@testing-library/dom": "10.4.2",
